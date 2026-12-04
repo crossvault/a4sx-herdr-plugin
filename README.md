@@ -14,6 +14,8 @@ peers of your meshes and joins a mesh from an invitation link.
 
 Version 0.5.0. Made by crossVault GmbH, the company behind a4sx. Not affiliated with herdr.
 
+a4sx meshes use the open a4sx protocol: spec, test vectors and a conformance suite at [github.com/crossvault/a4sx-protocol](https://github.com/crossvault/a4sx-protocol) (Draft, not independently reviewed).
+
 ## What you need
 
 - Linux, or WSL on Windows. This plugin does not support macOS yet.
